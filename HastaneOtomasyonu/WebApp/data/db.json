@@ -1,0 +1,155 @@
+{
+  "hastaneler": [
+    {
+      "id": 1,
+      "il": "İstanbul",
+      "ilce": "Kadıköy",
+      "ad": "DEMİRMED Kadıköy Hastanesi"
+    },
+    {
+      "id": 2,
+      "il": "İstanbul",
+      "ilce": "Nişantaşı",
+      "ad": "DEMİRMED Nişantaşı Tıp Merkezi"
+    },
+    {
+      "id": 3,
+      "il": "Ankara",
+      "ilce": "Çankaya",
+      "ad": "DEMİRMED Ankara Hastanesi"
+    },
+    {
+      "id": 4,
+      "il": "İzmir",
+      "ilce": "Konak",
+      "ad": "DEMİRMED İzmir Hastanesi"
+    }
+  ],
+  "poliklinikler": [
+    {
+      "id": 1,
+      "ad": "Beyin ve Sinir Cerrahisi"
+    },
+    {
+      "id": 2,
+      "ad": "Dahiliye (İç Hastalıkları)"
+    },
+    {
+      "id": 3,
+      "ad": "Kardiyoloji"
+    },
+    {
+      "id": 4,
+      "ad": "Göz Hastalıkları"
+    },
+    {
+      "id": 5,
+      "ad": "Ortopedi ve Travmatoloji"
+    },
+    {
+      "id": 6,
+      "ad": "Dermatoloji (Cildiye)"
+    }
+  ],
+  "doktorlar": [
+    {
+      "id": 1,
+      "hastaneId": 1,
+      "poliklinikId": 1,
+      "unvan": "Op. Dr.",
+      "adSoyad": "Ali Aslan",
+      "kullaniciKodu": "DR101",
+      "sifreHash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92"
+    },
+    {
+      "id": 2,
+      "hastaneId": 1,
+      "poliklinikId": 2,
+      "unvan": "Uzm. Dr.",
+      "adSoyad": "Ayşe Yılmaz",
+      "kullaniciKodu": "DR102",
+      "sifreHash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92"
+    },
+    {
+      "id": 3,
+      "hastaneId": 1,
+      "poliklinikId": 3,
+      "unvan": "Prof. Dr.",
+      "adSoyad": "Kemal Demir",
+      "kullaniciKodu": "DR103",
+      "sifreHash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92"
+    },
+    {
+      "id": 4,
+      "hastaneId": 2,
+      "poliklinikId": 4,
+      "unvan": "Op. Dr.",
+      "adSoyad": "Zeynep Arslan",
+      "kullaniciKodu": "DR104",
+      "sifreHash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92"
+    },
+    {
+      "id": 5,
+      "hastaneId": 2,
+      "poliklinikId": 5,
+      "unvan": "Op. Dr.",
+      "adSoyad": "Burak Çelik",
+      "kullaniciKodu": "DR105",
+      "sifreHash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92"
+    },
+    {
+      "id": 6,
+      "hastaneId": 3,
+      "poliklinikId": 2,
+      "unvan": "Uzm. Dr.",
+      "adSoyad": "Canan Aydın",
+      "kullaniciKodu": "DR106",
+      "sifreHash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92"
+    },
+    {
+      "id": 7,
+      "hastaneId": 3,
+      "poliklinikId": 6,
+      "unvan": "Uzm. Dr.",
+      "adSoyad": "Selin Yıldız",
+      "kullaniciKodu": "DR107",
+      "sifreHash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92"
+    },
+    {
+      "id": 8,
+      "hastaneId": 4,
+      "poliklinikId": 1,
+      "unvan": "Doç. Dr.",
+      "adSoyad": "Murat Aksoy",
+      "kullaniciKodu": "DR108",
+      "sifreHash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92"
+    }
+  ],
+  "hastalar": [
+    {
+      "id": 1,
+      "tc": "11111111110",
+      "ad": "Kardelen",
+      "soyad": "Demir",
+      "eposta": "kardelen.demir@ornek.com",
+      "telefon": "05383860423",
+      "dogumTarihi": "2003-09-03",
+      "boy": 172,
+      "kilo": 68,
+      "sifreHash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+      "kayitTarihi": "2026-12-30T20:39:10.566Z"
+    }
+  ],
+  "randevular": [
+    {
+      "id": 1,
+      "hastaId": 1,
+      "doktorId": 1,
+      "tarih": "2027-01-01",
+      "saat": "10:15",
+      "durum": "Onaylandı",
+      "not": "Kontrol muayenesi",
+      "olusturmaTarihi": "2026-12-30T20:39:10.567Z"
+    }
+  ]
+}
